@@ -10,6 +10,7 @@ Live translate each sentence, stream definitions of each phrase, and filter defi
   <img width="288" height="640" alt="image" src="https://github.com/user-attachments/assets/6a724fd0-61a9-4030-ac02-9c444f89c113" />
   <img width="288" height="640" alt="image" src="https://github.com/user-attachments/assets/fe376142-7e0b-44e6-b280-758823ccae1f" />
 </p>
+<i>new ui pics on playstore</i>
 
 ## Features
 - Maxmatch search (try to match all words in a sentence, if miss, try a lesser amount) to get the maximum possible accuracy that the database can affrod to provide instead of exact matching (and missing) hiragana / katakana words. Also suffixes to kanji influence the meaning, so this approach is required.
