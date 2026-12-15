@@ -18,16 +18,11 @@ For this reason, db is pushed to RAM to allow fast querying
 - Single page UI (activity_main.xml)
 
 ## Planned features / bugs lol:
-- add an alert when lost connection w spotify (10 min timeout from spot)
-- [bug] i think the empty space gets the translation of previouis line, fix pls.
-- finish pause button
 - multi lang support?
 - start playing on searched song
-- play pause button (+ settings toggle for this)
 - send word to anki w time in song n all metadata
-- Add a pop up to inform user to open spotify when null error (spotify kills self)
 - streaming jisho in bg
--  background using colors from album art?
+- background using colors from album art?
 - nicer resync (manual -> sync) animation and not a cut
 
 ### Done: 
@@ -45,6 +40,9 @@ For this reason, db is pushed to RAM to allow fast querying
 - x add about, github and version boxes in settings
 - x Loading circle for whenever loading: https://m3.material.io/components/progress-indicators/overview
 - x link an Anki deck and only show words in jisho tab that arent in anki deck
+- x add an alert when lost connection w spotify (10 min timeout from spot)
+- x finish pause button
+- x Add a pop up to inform user to open spotify when null error (spotify kills self)
 
 ## Credits
 https://github.com/ankidroid/Anki-Android/wiki/AnkiDroid-API - AnkiDroid API
