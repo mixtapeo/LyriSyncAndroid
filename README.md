@@ -3,7 +3,8 @@
 </p>
 
 # LyriSync Android
-Live translate each sentence, stream definitions of each phrase, and filter definitions (with an Anki deck) for a streaming Spotify song!
+Live translate each sentence, stream definitions of each phrase, and filter definitions (with an Anki deck) for a streaming Spotify song! <p>
+<b> Now on playstore!! <a href="https://play.google.com/store/apps/details?id=com.mixtapeo.lyrisync&hl=en" target="_blank">Play Store</a> </b>
 
 <p align="center">
   <img width="288" height="640" alt="image" src="https://github.com/user-attachments/assets/6a724fd0-61a9-4030-ac02-9c444f89c113" />
