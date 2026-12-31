@@ -31,3 +31,11 @@
 -keep class com.spotify.protocol.types.** { *; }
 -dontwarn com.fasterxml.jackson.databind.**
 -dontwarn com.spotify.base.annotations.**
+
+# Keep Room database implementations instantiated via reflection
+-keep class * extends androidx.room.RoomDatabase {
+    <init>();
+}
+
+# Keep Kuromoji package/classes so dictionary resources resolve via Class.getResourceAsStream
+-keep class com.atilika.kuromoji.** { *; }
