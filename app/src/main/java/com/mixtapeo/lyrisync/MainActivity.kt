@@ -243,6 +243,7 @@ class MainActivity : AppCompatActivity() {
     private var isBannerHiding = false
     private var sdkMarkedFrozen = false
     private var isReconnectRetryScheduled = false
+    private var isActivityStarted = false
     private var tokenRefreshStartedAtMs = 0L
     private val silentRefreshMutex = Mutex()
     private fun updateAnkiMode(mode: Int) {
@@ -1123,7 +1124,7 @@ class MainActivity : AppCompatActivity() {
 
     private val reconnectRetryRunnable = Runnable {
         isReconnectRetryScheduled = false
-        if (lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) {
+        if (isActivityStarted) {
             val activeProvider = getSharedPreferences("LyriSyncPrefs", MODE_PRIVATE)
                 .getString("MEDIA_PROVIDER", "SPOTIFY") ?: "SPOTIFY"
             if (activeProvider == "SPOTIFY") {
@@ -1273,6 +1274,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onStart() {
         super.onStart()
+        isActivityStarted = true
         val sharedPrefs = getSharedPreferences("LyriSyncPrefs", MODE_PRIVATE)
         val isFirstRun = sharedPrefs.getBoolean("IS_FIRST_RUN", true)
 
@@ -1284,6 +1286,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onStop() {
+        isActivityStarted = false
         super.onStop()
         cancelReconnectRetry()
         syncAndMonitorJob?.cancel() // Stop checking when app is hidden
@@ -1349,7 +1352,7 @@ class MainActivity : AppCompatActivity() {
                 spotifyAppRemote = appRemote
                 hideBanner()
 
-                if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) {
+                if (!isActivityStarted) {
                     return
                 }
 
@@ -1363,7 +1366,7 @@ class MainActivity : AppCompatActivity() {
                 isConnecting = false
                 Log.e("Lyrisync", "Connection failed: ${throwable.message}")
 
-                if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) {
+                if (!isActivityStarted) {
                     return
                 }
 

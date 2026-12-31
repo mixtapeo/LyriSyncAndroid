@@ -20,8 +20,8 @@ android {
         applicationId = "com.mixtapeo.lyrisync"
         minSdk = 24
         targetSdk = 36
-        versionCode = 23
-        versionName = "v0.68"
+        versionCode = 24
+        versionName = "v0.68-hotfix"
 
         manifestPlaceholders.putAll(
             mapOf(
