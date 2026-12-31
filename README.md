@@ -3,12 +3,14 @@
 </p>
 
 # LyriSync Android
-Live translate each sentence, stream definitions of each phrase, and filter definitions (with an Anki deck) for a streaming Spotify song!
+Live translate each sentence, stream definitions of each phrase, and filter definitions (with an Anki deck) for a streaming Spotify song! <p>
+<b> Now on playstore!! <a href="https://play.google.com/store/apps/details?id=com.mixtapeo.lyrisync&hl=en" target="_blank">Play Store</a> </b>
 
 <p align="center">
   <img width="288" height="640" alt="image" src="https://github.com/user-attachments/assets/6a724fd0-61a9-4030-ac02-9c444f89c113" />
   <img width="288" height="640" alt="image" src="https://github.com/user-attachments/assets/fe376142-7e0b-44e6-b280-758823ccae1f" />
 </p>
+<i>new ui pics on playstore</i>
 
 ## Features
 - Maxmatch search (try to match all words in a sentence, if miss, try a lesser amount) to get the maximum possible accuracy that the database can affrod to provide instead of exact matching (and missing) hiragana / katakana words. Also suffixes to kanji influence the meaning, so this approach is required.
@@ -16,16 +18,11 @@ For this reason, db is pushed to RAM to allow fast querying
 - Single page UI (activity_main.xml)
 
 ## Planned features / bugs lol:
-- add an alert when lost connection w spotify (10 min timeout from spot)
-- [bug] i think the empty space gets the translation of previouis line, fix pls.
-- finish pause button
 - multi lang support?
 - start playing on searched song
-- play pause button (+ settings toggle for this)
 - send word to anki w time in song n all metadata
-- Add a pop up to inform user to open spotify when null error (spotify kills self)
 - streaming jisho in bg
--  background using colors from album art?
+- background using colors from album art?
 - nicer resync (manual -> sync) animation and not a cut
 
 ### Done: 
@@ -43,6 +40,9 @@ For this reason, db is pushed to RAM to allow fast querying
 - x add about, github and version boxes in settings
 - x Loading circle for whenever loading: https://m3.material.io/components/progress-indicators/overview
 - x link an Anki deck and only show words in jisho tab that arent in anki deck
+- x add an alert when lost connection w spotify (10 min timeout from spot)
+- x finish pause button
+- x Add a pop up to inform user to open spotify when null error (spotify kills self)
 
 ## Credits
 https://github.com/ankidroid/Anki-Android/wiki/AnkiDroid-API - AnkiDroid API
